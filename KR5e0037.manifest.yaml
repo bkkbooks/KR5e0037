@@ -1,0 +1,65 @@
+canonical_identifier: bkk:krp/KR5e0037/v1
+canonical_location: https://kanripo.org/bkk/KR5e0037/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 太平兩同書
+  identifiers:
+    alt_id:
+    - DZ1135
+  date: '2015-08-29 02:07:13.564272'
+  source:
+    repository: kanripo
+    path: KR5e0037
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5e0037_000.yaml, hash: 'sha256:bd8c7e3f31a5d18e6e0293b7d8bd99aedc4bd40aa657e6bc711e51908fa15471'}
+  - {seq: 1, filename: KR5e0037_001.yaml, hash: 'sha256:4f663899e7f4777dead8084e8112dd27a89d7c00c6db4c82488afa1994268b74'}
+  - {seq: 2, filename: KR5e0037_002.yaml, hash: 'sha256:2af2b316fe465bea4a208db40fb1d838cd9c274819d11f511a0165a358cd3ba5'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5e0037_001.markers.yaml, hash: 'sha256:335f8460421a276d6f3ae9c92c341d1a28a2d63227368f561e9cb6d13fda5e1a'}
+  - {seq: 2, role: markers, filename: assets/KR5e0037_002.markers.yaml, hash: 'sha256:c016a2863553db8233c48d6b4d6d3cf22531cb0f676d975ded424409c0ab31f3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5e0037_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 3555
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5e0037_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 3335
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:99e46cc7d69ce625d897b7bd1c07cfd2e6b25afa74f42d8c5bcf139537cf91f1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

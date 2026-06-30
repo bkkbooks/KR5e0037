@@ -1,0 +1,53 @@
+canonical_identifier: bkk:krp/KR5e0037/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5e0037/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太平兩同書
+  date: '2015-08-29 02:07:13.564272'
+  source:
+    repository: kanripo
+    path: KR5e0037
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5e0037_000-HFL.yaml, hash: 'sha256:a0f176a677aaf2a3887b8a6c3b7a01aee777137f444fa93794272f25f11b20c7'}
+  - {seq: 1, filename: KR5e0037_001-HFL.yaml, hash: 'sha256:9b5ce98f48b257e5a6d981c018f96d4cf4d23f2de26ed5f6d91a43a11cc0e435'}
+  - {seq: 2, filename: KR5e0037_002-HFL.yaml, hash: 'sha256:cdfd564b1254018ad502df5552ae02502dc2d23bbdac95f4de4087f57d310638'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5e0037_001-HFL.markers.yaml, hash: 'sha256:230804f7a47067120ea916c2a4d26fa8bad00db610fb0e6ba365165c765efe52'}
+  - {seq: 2, role: markers, filename: assets/KR5e0037_002-HFL.markers.yaml, hash: 'sha256:1efd872fbed72918123a039b941659fda4948a22e6b1729cbe2b0f6107752fa6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5e0037_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 3555
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5e0037_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 3335
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:7ed9e25118e9f71ebdc47e9fc12fb8c8fafd6e5997cf0fd62d750029b2b2efb7
